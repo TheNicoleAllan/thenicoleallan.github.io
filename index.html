@@ -3,54 +3,225 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TheNicoleAllan</title>
+  <title>The Nicole Allan · Professional Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --navy: #0f2c4c;
+      --navy-soft: #1a3a5c;
+      --gold: #c5a572;
+      --ivory: #faf8f5;
+      --text: #2c2c2c;
+      --muted: #5c5c5c;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: Georgia, serif;
-      max-width: 700px;
-      margin: 60px auto;
-      padding: 0 20px;
-      background-color: #f7f4ef;
-      color: #2b2b2b;
+      font-family: "Inter", system-ui, sans-serif;
+      background: var(--ivory);
+      color: var(--text);
+      line-height: 1.65;
+      font-weight: 300;
     }
-    h1 {
-      color: #172c3b;
-      font-size: 3em;
-    }
-    a {
-      color: #172c3b;
-      font-weight: bold;
-    }
-    a:hover {
-      color: #a67c37;
+    .topbar {
+      text-align: center;
+      padding: 18px 20px;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1px solid #eee9e3;
     }
     nav {
-      margin-bottom: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      padding: 22px 20px;
+      font-size: 0.9rem;
     }
     nav a {
-      margin-right: 20px;
+      color: var(--navy);
+      text-decoration: none;
+      letter-spacing: 0.03em;
+    }
+    nav a:hover { color: var(--gold); }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 60px 28px 100px;
+    }
+    .label {
+      color: var(--gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(2.8rem, 7vw, 4.4rem);
+      font-weight: 400;
+      line-height: 1.08;
+      color: var(--navy);
+      margin-bottom: 20px;
+    }
+    .lead {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 620px;
+      margin-bottom: 32px;
+    }
+    .services-row {
+      font-size: 0.92rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--navy);
+      margin: 36px 0 48px;
+    }
+    section { margin: 72px 0; }
+    h2 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 2.1rem;
+      font-weight: 400;
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+    .service {
+      padding: 28px 0;
+      border-top: 1px solid #eee9e3;
+    }
+    .service h3 {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.35rem;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+    .stats {
+      display: grid;
+      gap: 18px;
+      margin: 28px 0;
+    }
+    .stat strong {
+      display: block;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.6rem;
+      color: var(--navy);
+    }
+    blockquote {
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: 1.55rem;
+      font-style: italic;
+      color: var(--navy);
+      margin: 32px 0;
+      line-height: 1.4;
+    }
+    .cta-box {
+      text-align: center;
+      margin-top: 80px;
+      padding: 48px 20px;
+      border-top: 1px solid #eee9e3;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 36px;
+      border: 1px solid var(--navy);
+      color: var(--navy);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+    }
+    .button:hover {
+      background: var(--navy);
+      color: var(--ivory);
+    }
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 0.8rem;
+      color: var(--muted);
     }
   </style>
 </head>
 <body>
+
+  <div class="topbar">Fort Saskatchewan ✦ Alberta ✦ Professional Services · Personal Commitment</div>
+
   <nav>
     <a href="index.html">Home</a>
-    <a href="contact.html">Contact</a>
+    <a href="https://thenicoleallan.com/about/">About</a>
+    <a href="https://thenicoleallan.com/contact/">Contact</a>
+    <a href="https://thenicoleallan.com">Main Site</a>
   </nav>
 
-  <h1>TheNicoleAllan</h1>
-  <p>Professional Portfolio | Healthcare Leadership | Community Impact</p>
+  <div class="container">
 
-  <h2>About</h2>
-  <p>I am a healthcare leader, Practical Nurse student and community volunteer based in Fort Saskatchewan, Alberta, committed to service, leadership and lasting community impact.</p>
+    <div class="label">Professional Portfolio</div>
+    <h1>A legacy of service.<br>A future of possibility.</h1>
+    <p class="lead">An elevated, personal approach to legal administration, property stewardship, disability services, and nursing-focused education—guided by experience, integrity, and a commitment to people.</p>
 
-  <h2>Focus Areas</h2>
-  <ul>
-    <li>Healthcare leadership</li>
-    <li>Community impact</li>
-    <li>Service and volunteerism</li>
-  </ul>
+    <div class="services-row">Legal ✦ Property ✦ Nursing ✦ Disability</div>
 
-  <p><a href="https://thenicoleallan.com">Visit TheNicoleAllan.com</a></p>
+    <p style="font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--navy); margin-bottom: 8px;">Nicole Allan</p>
+    <p style="letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.85rem; color: var(--muted);">Founder ✦ Student ✦ Advocate</p>
+
+    <section>
+      <h2>Expertise across the work that matters.</h2>
+      <p style="margin-bottom: 28px;">Different disciplines. One consistent philosophy: clear communication, careful attention, and personalized professional support.</p>
+
+      <div class="service">
+        <h3>Allan Legal Services</h3>
+        <p>Legal-administrative assistance, documentation support, and community advocacy, rooted in long experience with procedures and institutions.</p>
+      </div>
+      <div class="service">
+        <h3>Allan Property Services</h3>
+        <p>Property insight shaped by about 25 years of ownership, management, and practical oversight.</p>
+      </div>
+      <div class="service">
+        <h3>Allan Nursing Services</h3>
+        <p>A developing healthcare identity grounded in Practical Nurse education at NorQuest College. Regulated nursing services are not offered here.</p>
+      </div>
+      <div class="service">
+        <h3>Allan Disability Services</h3>
+        <p>Patient, informed support for people and families navigating healthcare, education, government, and other complex systems.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>One career is never the whole story.</h2>
+      <p>A business owner, experienced administrator, community advocate, and Practical Nurse student at NorQuest College, Nicole Allan brings an uncommon breadth of lived and professional experience to everything she undertakes.</p>
+      <p>Her work across legal services, property administration, disability services, and healthcare education shares a simple belief: people deserve to be heard, supported, and treated with dignity.</p>
+
+      <div class="stats">
+        <div class="stat"><strong>25+</strong> Years of property ownership and management experience</div>
+        <div class="stat"><strong>17+</strong> Years of pro bono legal-administrative and community support</div>
+        <div class="stat"><strong>Future</strong> in medicine</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="label">The Philosophy</div>
+      <blockquote>“Professional excellence means nothing without humanity.”</blockquote>
+      <p>Learning. Leadership. Service. A future built one meaningful step at a time.</p>
+    </section>
+
+    <section>
+      <div class="label">My Mission</div>
+      <blockquote>“Achieve, as though it is EVERYTHING you have ever wanted… because IT IS.”</blockquote>
+      <p style="text-align: right; font-style: italic;">~ Nicole Allan</p>
+    </section>
+
+    <div class="cta-box">
+      <h2>The next step is a conversation.</h2>
+      <p>Describe what you need. Nicole replies personally and confirms the fee before you commit.</p>
+      <a class="button" href="https://thenicoleallan.com/contact/">Get in touch</a>
+    </div>
+
+  </div>
+
+  <footer>The Nicole Allan · Professional Portfolio · Fort Saskatchewan, Alberta</footer>
+
 </body>
 </html>
